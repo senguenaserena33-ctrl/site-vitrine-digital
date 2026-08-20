@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Page Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+    
+    <div class="barre-menu">
+        <div class="mon-logo">Mon <span>Digital</span></div>
+        
+        <!-- Le bouton pour le téléphone -->
+        <div class="bouton-burger" id="boutonMenu">
+            <div class="barre"></div>
+            <div class="barre"></div>
+            <div class="barre"></div>
+        </div>
+
+        
+        <div class="les-liens" id="menuLiens">
+            <a href="index.html">Accueil</a>
+            <a href="apropos.html">A Propos</a>
+            <a href="realisation.html">Réalisations</a>
+            <a href="contact.html" class="ici">Contact</a>
+        </div>
+        <div class="nettoyer"></div> 
+    </div>
+
+    <div class="conteneur">
+        <div class="grand-titre">
+            <h1>Parlons de votre projet</h1>
+            <p>Je suis à votre écoute. Remplissez le formulaire ou contactez-moi directement.</p>
+        </div>
+
+        <div class="bloc-gauche">
+            <form action="https://formsubmit.co" method="post">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="contact.html?success=true">
+
+                <div id="message-ok">Votre message a bien été envoyé !</div>
+
+                <div class="boite-champ">
+                    <label>Nom complet</label>
+                    <input type="text" name="Nom" required>
+                </div>
+
+                <div class="boite-champ">
+                    <label>Email</label>
+                    <input type="email" name="Email" required>
+                </div>
+
+                <div class="boite-champ">
+                    <label>Message</label>
+                    <textarea name="Message" rows="8" required></textarea>
+                </div>
+
+                <input type="submit" value="Envoyer le message" class="mon-bouton">
+            </form>
+        </div>
+
+        <!-- Infos à droite -->
+        <div class="bloc-droite">
+            <div class="boite-info">
+                <h3>Coordonnées</h3>
+                <p><b>Email :</b> contact@mondigital.cm</p>
+                <p><b>Localisation :</b> Yaoundé, Cameroun</p>
+                <br>
+                <a href="https://wa.me" target="_blank" class="bouton-whatsapp">Écrire sur WhatsApp</a>
+            </div>
+        </div>
+        
+        <div class="nettoyer"></div>
+    </div>
+
+    <div class="mon-footer">
+        <div class="footer-contenu">
+            <div class="footer-texte">
+                <h3>Mon Digital</h3>
+                <p>Création de sites web et accompagnement numérique au Cameroun.</p>
+            </div>
+            <div class="footer-texte">
+                <h3>Navigation</h3>
+                <p><a href="index.html">Accueil</a></p>
+                <p><a href="apropos.html">A Propos</a></p>
+                <p><a href="contact.html">Contact</a></p>
+            </div>
+            <div class="footer-texte">
+                <h3>Légal</h3>
+                <p><a href="#">Mentions Légales</a></p>
+                <p><a href="#">Confidentialité</a></p>
+            </div>
+            <div class="nettoyer"></div>
+        </div>
+        <div class="footer-bas">
+            <p>&copy; 2026 Mon Digital. Tous droits réservés.</p>
+        </div>
+    </div>
+    <script>
+    var bouton = document.getElementById('boutonMenu');
+    var menu = document.getElementById('menuLiens');
+    
+    // Quand on clique, on montre ou on cache le menu
+    bouton.onclick = function() {
+        // Correction de la double propriété .style.style
+        if (menu.style.display === 'block') {
+            menu.style.display = 'none';
+        } else {
+            menu.style.display = 'block';
+        }
+    };
+    
+    // Message de succès après envoi
+    var parametres = new URLSearchParams(window.location.search);
+    if (parametres.get('success') === 'true') {
+        document.getElementById('message-ok').style.display = 'block';
+    }
+    
+</script>
+</body>
+</html>
+

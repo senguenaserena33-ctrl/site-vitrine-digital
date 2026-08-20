@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>formulaire</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'poppins',sans-serif;
+        }
+      body{
+          min-height: 100vh;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          padding: 20px;
+          background: url( image/image2.jpg) no-repeat center center/cover;
+      }
+      .form {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          height: auto;
+          width: 100%;
+          max-width: 400px;
+          padding: 40px 30px;
+          border: 1px solid rgba(221, 138, 138,0.3);
+          border-radius: 25px;
+          background-color: rgba(0 red,0 green,0, 0.5 alpha);
+          backdrop-filter: blur(10px);
+          box-shadow: inset -5px -5px  10px rgba(0 red, 0 green, 0 blue, 0.5 alpha);
+      }
+.form h1{
+    color: rgb(103, 184, 238);
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 4px solid rgba(255 red, 255 green, 255 blue, 0.5 alpha);
+    margin-bottom: 40px;
+    text-align: center;
+}
+.box {
+    padding: 15px  20px;
+    margin: 15px 0;
+    width: 100%;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background-color: rgba(0 red, 0 green, 0 blue, 0.5 alpha);
+    box-shadow: inset -3px -3px  5px rgba(0 red, 0 green, 0 blue, 0.5 alpha);
+    color: rgb(26, 25, 25);
+    font-size: 1rem;
+}
+#submit {
+    padding: 15px 20px;
+    margin-top: 30px ;
+    width: 100%;
+    background-color: rgba(138 red, 43 green, 226 blue, 0.8 alpha);
+    box-shadow: inset -3px -3px 5px rgba(0 red, 0 green, 0 blue, 0.5 alpha) ;
+    color: rgb(202, 110, 104);
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#submit:hover {
+    background-color: rgba(219 red, 32 green, 147 blue, 0.9 alpha);
+  transform: scale(1.05);
+
+}
+@media (max-width: 480px){
+    .form {padding:  30 px 20px;}
+}
+.form h1{
+    font-size: 2rem;
+}
+}
+
+    </style>
+</head>
+<body>
+    <form action="index.html" class=" form">
+            <h1>LOGIN</h1>
+   <input type="email" class="box" placeholder="Entrer votre Username">
+   <input type="password" class="box" placeholder="Entrer votre Mot de passe required">
+   <input type="submit" value="sign in" id="submit">
+
+    </form>
+</body>
+</html>

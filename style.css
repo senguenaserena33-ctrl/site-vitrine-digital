@@ -1,0 +1,182 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box ;
+    font-family: 'popins',sans-serif;
+}
+body {
+    justify-content: center;
+    min-height: 100vh;
+    background: url( image/p.jpg) no-repeat center center/cover;
+line-height: 1.6;
+}
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;    
+}
+nav a {
+    position: relative;
+    font-size: 1.1em;
+    font-weight: 500px;
+    color: rgb(235, 218, 213);
+    text-decoration: none;
+    padding: 8px 20px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color:rgb(216, 57, 216);
+}
+nav a span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    border-bottom: 2px solid #00aaff;
+    border-radius: 8px;
+    transform: scale(0) translateY(20px);
+    opacity: 0;
+    transition: 0.4s;
+    z-index: -1;
+}
+nav a:hover span {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+}
+
+.conteneur {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+.conteneur h2 {
+    font-size: 2.5rem;
+    background: linear-gradient(90deg, #54b2e0,#ff00aa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 40px;
+}
+.service {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+    gap: 30px;
+}
+.carte {
+    background: #111;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #222;
+    text-align: center;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+.carte::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent,rgba(0,170,255,0.1),transparent);
+    transition: 0.5s;
+}
+.carte:hover::before {
+    left: 100%;
+}
+.carte:hover {
+    transform: translateY(-10px);
+    border-color: #00aaff;
+    box-shadow: 0 20px 40px rgba(0,170,255,0.2);
+}
+.carte p {
+    color: #ccc;
+   font-size: 0.95rem;
+}
+.carte h3 {
+    color: rgb(66,209, 209);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+@media ( max-width:768px) {
+    nav {
+        flex-direction: column;
+       gap: 10px;
+       padding: 15px;
+    }
+    nav a {
+        margin: 1rem;
+        padding: 10px;
+    }++
+    .bande {
+        min-height: 300px;
+        padding: 40px 20px;
+    }
+    .bande h1 {
+        font-size: 1.8rem;
+        
+    }
+    .conteneur h2 {
+        font-size: 1.2rem;
+    }
+    .service {
+        grid-template-columns: 1fr;
+    }
+    .carte {
+        padding: 25px 20px;
+    }
+}
+@media ( max-width:480px) {
+    .bande h1 {
+        font-size: 1.5rem;
+        
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
